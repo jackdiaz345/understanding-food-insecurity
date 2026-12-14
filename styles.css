@@ -164,6 +164,10 @@ h1 em, h2 em { color: var(--green-deep); font-style: normal; }
 .feature-card > p { margin-bottom: 18px; color: #718186; font-size: .76rem; line-height: 1.75; }
 .feature-card-dark .card-number { color: #a9bf9f; }
 .feature-card-dark > p { color: #c3cecc; }
+.feature-photo { margin: 0 0 18px; }
+.feature-photo img { display: block; width: 100%; aspect-ratio: 1.35; object-fit: cover; }
+.feature-photo figcaption { margin-top: 6px; color: #899594; font-size: .6rem; line-height: 1.5; }
+.feature-card-dark .feature-photo figcaption { color: #b3c2c0; }
 .learn-more { border-top: 1px solid #e3e9e4; }
 .feature-card-dark .learn-more { border-color: rgba(255,255,255,.2); }
 .learn-more summary { display: flex; justify-content: space-between; padding-top: 13px; cursor: pointer; color: var(--green-deep); font-size: .7rem; font-weight: 700; list-style: none; }
@@ -173,6 +177,17 @@ h1 em, h2 em { color: var(--green-deep); font-style: normal; }
 .learn-more[open] summary span { transform: rotate(45deg); }
 .learn-more p { margin: 10px 0 0; color: #7c8c8d; font-size: .71rem; line-height: 1.7; }
 .feature-card-dark .learn-more p { color: #bdc9c7; }
+.economy-visuals { margin-top: 31px; }
+.economy-visuals-heading { display: flex; align-items: end; justify-content: space-between; gap: 25px; margin-bottom: 14px; }
+.economy-visuals-heading h3 { margin: 0; font-size: 1.15rem; }
+.economy-visuals-heading p { max-width: 470px; margin: 0; color: #718186; font-size: .7rem; line-height: 1.65; }
+.economy-visual-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+.economy-visual-card { min-width: 0; margin: 0; padding: 10px; background: white; }
+.economy-visual-card img { display: block; width: 100%; aspect-ratio: 1.4; object-fit: contain; background: #f7f8f5; }
+.economy-visual-card figcaption { display: flex; flex-direction: column; gap: 4px; padding: 11px 3px 3px; }
+.economy-visual-card figcaption strong { font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif; font-size: .77rem; }
+.economy-visual-card figcaption span { color: #718186; font-size: .63rem; line-height: 1.55; }
+.image-credit-note { margin: 9px 0 0; color: #899594; font-size: .62rem; }
 .callout-row { display: grid; grid-template-columns: 44px 1fr auto; align-items: center; gap: 17px; margin-top: 23px; padding: 18px 22px; background: #e9eee5; }
 .callout-symbol { display: grid; width: 36px; height: 36px; place-items: center; color: white; background: var(--green-deep); border-radius: 50%; }
 .callout-row p { margin: 0; color: #607377; font-size: .76rem; }
@@ -188,6 +203,9 @@ h1 em, h2 em { color: var(--green-deep); font-style: normal; }
 .access-distinction p { margin: 7px 0 0; color: #66787a; font-size: .73rem; line-height: 1.7; }
 .access-distinction strong { color: var(--ink); }
 .food-desert-explainer { padding: 21px; background: var(--paper); }
+.food-access-figure { margin: 0 0 21px; }
+.food-access-figure img { display: block; width: 100%; height: auto; }
+.food-access-figure figcaption { margin-top: 7px; color: #899594; font-size: .61rem; line-height: 1.5; }
 .distance-art { position: relative; height: 170px; margin-bottom: 21px; overflow: hidden; background: #e8eee6; }
 .distance-art:before { position: absolute; top: -25px; left: 44%; width: 56px; height: 230px; background: #b6b09f; content: ""; transform: rotate(38deg); }
 .distance-art:after { position: absolute; top: -15px; left: calc(44% + 24px); width: 2px; height: 220px; background: #f5f0e2; content: ""; transform: rotate(38deg); }
@@ -211,6 +229,8 @@ h1 em, h2 em { color: var(--green-deep); font-style: normal; }
 .compact-heading { margin-bottom: 28px; }
 .image-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
 .image-card { min-width: 0; margin: 0; background: white; }
+.image-card > img { display: block; width: 100%; height: 144px; object-fit: cover; background: white; }
+.image-redlining > img { object-fit: contain; }
 .placeholder-art { position: relative; height: 144px; overflow: hidden; }
 .image-card figcaption { display: flex; flex-direction: column; gap: 1px; padding: 12px 14px 14px; }
 .image-card figcaption span { color: #869390; font-size: .56rem; text-transform: uppercase; letter-spacing: .07em; }
@@ -272,6 +292,7 @@ h1 em, h2 em { color: var(--green-deep); font-style: normal; }
 .history-section { padding-bottom: 110px; }
 .history-layout { display: grid; grid-template-columns: .92fr 1.08fr; gap: 55px; }
 .history-visual { padding: 14px; background: white; }
+.history-map { display: block; width: 100%; max-height: 430px; object-fit: contain; background: white; }
 .history-art { position: relative; height: 355px; overflow: hidden; background: #d9e2d7; }
 .history-streets { position: absolute; inset: -10%; background-image: linear-gradient(30deg, transparent 47%, rgba(245,242,224,.8) 48%, rgba(245,242,224,.8) 51%, transparent 52%), linear-gradient(120deg, transparent 47%, rgba(245,242,224,.8) 48%, rgba(245,242,224,.8) 51%, transparent 52%), linear-gradient(90deg, transparent 48%, rgba(135,153,132,.35) 49%, rgba(135,153,132,.35) 52%, transparent 53%); background-size: 95px 80px, 110px 85px, 65px 75px; transform: rotate(-7deg); }
 .district { position: absolute; display: grid; width: 105px; height: 105px; place-content: center; color: white; border-radius: 50%; text-align: center; font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif; font-size: 1.65rem; font-weight: 800; line-height: 1; }
@@ -403,6 +424,10 @@ h1 em, h2 em { color: var(--green-deep); font-style: normal; }
   .concept-copy h3 { font-size: 1.45rem; }
   .feature-grid { grid-template-columns: 1fr; }
   .feature-card { min-height: auto; padding: 23px 21px; }
+  .economy-visuals-heading { display: block; }
+  .economy-visuals-heading p { margin-top: 7px; }
+  .economy-visual-grid { grid-template-columns: 1fr; }
+  .economy-visual-card img { aspect-ratio: 1.6; }
   .callout-row { grid-template-columns: 40px 1fr; gap: 10px; }
   .callout-row .text-link { grid-column: 2; }
   .visual-stories { padding: 58px 0 61px; }
@@ -421,6 +446,7 @@ h1 em, h2 em { color: var(--green-deep); font-style: normal; }
   .map-caveat { margin-left: 0; }
   .history-layout { grid-template-columns: 1fr; gap: 22px; }
   .history-art { height: 290px; }
+  .history-map { max-height: 410px; }
   .district { width: 85px; height: 85px; font-size: 1.3rem; }
   .district-one { left: 28px; }
   .district-two { left: 36%; }
