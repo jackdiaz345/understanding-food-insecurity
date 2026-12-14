@@ -201,6 +201,11 @@ h1 em, h2 em { color: var(--green-deep); font-style: normal; }
 .food-desert-explainer h3 { margin-bottom: 7px; font-size: 1.2rem; }
 .food-desert-explainer p { margin-bottom: 10px; color: #738286; font-size: .73rem; line-height: 1.75; }
 .food-desert-explainer .desert-conclusion { margin: 0; padding-top: 10px; color: var(--green-deep); border-top: 1px solid var(--line); font-weight: 600; }
+.map-source-link { position: relative; display: block; margin-top: 16px; padding: 11px 35px 11px 13px; background: #e9eee5; border-left: 2px solid var(--green-deep); transition: background .2s ease, transform .2s ease; }
+.map-source-link:hover, .map-source-link:focus-visible { background: #dfe8d9; transform: translateX(2px); }
+.map-source-link > span { display: block; margin-bottom: 2px; color: #788b7d; font-size: .53rem; font-weight: 700; letter-spacing: .1em; }
+.map-source-link strong { display: block; color: var(--ink); font-family: "Avenir Next", Avenir, "Segoe UI", sans-serif; font-size: .76rem; }
+.map-source-link b { position: absolute; top: 50%; right: 12px; color: var(--green-deep); font-weight: 400; transform: translateY(-50%); }
 
 .visual-stories { padding: 73px 0 81px; background: #eef1eb; }
 .compact-heading { margin-bottom: 28px; }
@@ -277,6 +282,7 @@ h1 em, h2 em { color: var(--green-deep); font-style: normal; }
 .map-compass { position: absolute; top: 18px; right: 20px; color: #526a5c; font-size: .55rem; font-weight: 700; text-align: center; }
 .history-pin { position: absolute; top: 46%; left: 25%; color: #243f48; font-size: 1.3rem; text-shadow: 0 0 0 5px white; }
 .history-visual > p { margin: 10px 0 0; color: #899594; font-size: .6rem; }
+.history-visual .map-source-link { margin-top: 12px; }
 .history-accordions { border-top: 1px solid var(--line); }
 .history-item { padding: 18px 3px 17px; border-bottom: 1px solid var(--line); }
 .history-item summary { display: grid; grid-template-columns: 37px 1fr 20px; align-items: center; cursor: pointer; list-style: none; }

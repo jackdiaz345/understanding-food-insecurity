@@ -17,6 +17,7 @@ Then open `http://localhost:8000`.
 - Learning chapters on food insecurity, economic policy, food access, historical racism, systems connections, and solutions.
 - Interactive concept explorer, clickable systems map, expandable learning sections, mobile navigation, and a progress tracker saved in the browser.
 - Original CSS/SVG illustrations used as placeholders, clearly labeled as conceptual rather than documentary images.
+- Links to the USDA Food Access Research Atlas and Mapping Inequality for authoritative, interactive food-access and historical redlining maps.
 - Links to USDA, Feeding America, Mapping Inequality, and Federal Trade Commission resources.
 
 The Bergen County estimate is from Feeding America's *Map the Meal Gap* for 2023. Market concentration figures are presented with their year; definitions and estimates can vary by source and methodology.
